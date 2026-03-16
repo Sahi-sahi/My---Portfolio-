@@ -1,0 +1,147 @@
+body {
+  background-color: #f0f4f8;
+  font-family: Georgia, serif;
+  margin: 0;
+  padding: 20px;
+  transition: background-color 0.5s ease;
+}
+ 
+.header {
+  background-color: #1a1a2e;
+  padding: 40px;
+  text-align: center;
+}
+ 
+
+.section {
+  background-color: #ffffff;
+  margin: 30px auto;
+  max-width: 800px;
+  padding: 30px;
+  border-radius: 8px;
+}
+ 
+.section.dark {
+  background-color: #1a1a2e;
+}
+ 
+
+.btn {
+  background-color: #e94560;
+  color: #ffffff;
+  border: none;
+  padding: 12px 28px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 10px 5px;
+  transition: background-color 0.3s ease;
+}
+ 
+.btn:hover {
+  background-color: #c73652;
+}
+ 
+.btn-reset {
+  background-color: #1a1a2e;
+}
+ 
+.btn-reset:hover {
+  background-color: #2d2d4e;
+}
+ 
+
+.post-card {
+  background-color: #f9f9f9;
+  border-left: 4px solid #e94560;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 4px;
+}
+ 
+.post-card h4 {
+  color: #1a1a2e;
+  font-size: 16px;
+  margin: 0 0 8px 0;
+  text-transform: capitalize;
+}
+ 
+.post-card p {
+  color: #666666;
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.6;
+}
+ 
+.form-group{
+  margin-bottom: 20px;
+}
+ 
+.form-group label {
+  display: block;
+  color: #1a1a2e;
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+ 
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  border: 2px solid #cccccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-family: Georgia, serif;
+  transition: border-color 0.3s ease;
+  outline: none;
+}
+ 
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #e94560;
+}
+ 
+.form-group input.invalid,
+.form-group textarea.invalid {
+  border-color: #ff0000;
+}
+ 
+.form-group input.valid,
+.form-group textarea.valid {
+  border-color: #28a745;
+}
+ 
+.error {
+  color: #ff0000;
+  font-size: 13px;
+  margin-top: 4px;
+  display: block;
+}
+ 
+.success-msg {
+  margin-top: 15px;
+  padding: 15px;
+  background-color: #d4edda;
+  color: #155724;
+  border-radius: 6px;
+  font-size: 15px;
+  display: none;
+}
+@media (max-width: 768px){
+    body { padding:10px;}
+    .header {padding: 25px 15px;}
+    .section {margin: 15px auto; padding: 20px;}
+    .btn{ padding: 10px 20px; font-size: 14px;}
+}
+
+@media (max-width: 480px){
+    body {padding: 5px;
+    .header h1{font-size: 26px !important;}
+    .header p{font-size: 13px !important;}
+    .header img{width: 100px !important; height: 100px !important;}
+    .section {margin:10px auto; padding: 15px;}
+    .btn {width: 100%; margin: 5px 0;
+    }}
+}
